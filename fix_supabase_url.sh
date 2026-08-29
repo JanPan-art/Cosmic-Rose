@@ -1,0 +1,3 @@
+#!/bin/bash
+sed -i 's/private val SUPABASE_URL = BuildConfig.SUPABASE_URL/private val SUPABASE_URL = if (BuildConfig.SUPABASE_URL == "MY_SUPABASE_URL") "https:\/\/xyzcompany.supabase.co" else BuildConfig.SUPABASE_URL/g' /app/applet/app/src/main/java/com/example/ui/screens/SupabaseM3Screen.kt
+sed -i 's/private val SUPABASE_PUBLISHABLE_KEY = BuildConfig.SUPABASE_ANON_KEY/private val SUPABASE_PUBLISHABLE_KEY = if (BuildConfig.SUPABASE_ANON_KEY == "MY_SUPABASE_ANON_KEY") "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.dummyKey" else BuildConfig.SUPABASE_ANON_KEY/g' /app/applet/app/src/main/java/com/example/ui/screens/SupabaseM3Screen.kt
